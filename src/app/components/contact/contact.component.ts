@@ -14,6 +14,8 @@ export class ContactComponent {
     { label: "+91 99993 58788", href: "tel:+919999358788" },
     { label: "+91 96506 68464", href: "tel:+919650668464" },
   ];
+  // Embedded Google Map is temporarily hidden — set to true to show it again.
+  readonly showMap = false;
   readonly directionsUrl =
     "https://www.google.com/maps/search/?api=1&query=Tahir+Hussain+Decorator+Khanpur+New+Delhi";
   readonly projectTypes = ["Residential", "Commercial", "Government", "Decor only", "Other"];
