@@ -24,13 +24,16 @@ export class DesignsComponent {
   activeFilter = signal<FilterType>('all');
   lightboxItem = signal<DesignItem | null>(null);
 
+  // 3D designs are temporarily hidden (tab + images) — set to true to show them again.
+  readonly show3dDesigns = false;
+
   readonly filters: { key: FilterType; label: string }[] = [
     { key: 'all', label: 'All Designs' },
     { key: 'layout', label: 'Layout' },
     { key: 'elevation', label: 'Elevation View' },
     { key: '2d-drawing', label: '2D Drawing' },
     { key: '3d-design', label: '3D Design' },
-  ];
+  ].filter(f => this.show3dDesigns || f.key !== '3d-design') as { key: FilterType; label: string }[];
 
   readonly allDesigns: DesignItem[] = [
     // === Luxury Apartment ===
@@ -194,10 +197,13 @@ export class DesignsComponent {
     },
   ];
 
+  /** Designs that can be shown at all (excludes 3D while show3dDesigns is false). */
+  private readonly visibleDesigns = this.allDesigns.filter(d => this.show3dDesigns || d.type !== '3d-design');
+
   filteredDesigns = computed(() => {
     const filter = this.activeFilter();
-    if (filter === 'all') return this.allDesigns;
-    return this.allDesigns.filter(d => d.type === filter);
+    if (filter === 'all') return this.visibleDesigns;
+    return this.visibleDesigns.filter(d => d.type === filter);
   });
 
   lightboxIndex = computed(() => {

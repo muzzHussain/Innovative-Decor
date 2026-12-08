@@ -75,60 +75,82 @@
      and stats row. Right 60% = full-bleed image with gradient fade.
      Typewriter effect kept on italic sub-tagline.
      ============================================================ -->
-<section class="relative min-h-[calc(100vh-72px)] flex items-center overflow-hidden bg-stone-950">
-
+<section
+  class="relative min-h-[calc(100vh-72px)] flex items-center overflow-hidden bg-stone-950"
+>
   <!-- Full-bleed background: image bleeds on the right, gradient fades into dark on the left -->
   <div class="absolute inset-0 z-0">
     <div
       class="absolute right-0 top-0 bottom-0 w-full lg:w-[65%] bg-cover bg-center bg-no-repeat"
-      style="background-image: url('assets/images/homepage.jpg')"
+      style="background-image: url(&quot;assets/images/homepage.jpg&quot;)"
     ></div>
     <!-- Left-to-right gradient: opaque dark → transparent, blending image into dark panel -->
-    <div class="absolute inset-0 bg-gradient-to-r from-stone-950 via-stone-950/95 lg:via-stone-950/75 to-stone-950/10"></div>
+    <div
+      class="absolute inset-0 bg-gradient-to-r from-stone-950 via-stone-950/95 lg:via-stone-950/75 to-stone-950/10"
+    ></div>
     <!-- Bottom vignette for readability near scroll indicator -->
-    <div class="absolute inset-0 bg-gradient-to-t from-stone-950/70 via-transparent to-transparent"></div>
+    <div
+      class="absolute inset-0 bg-gradient-to-t from-stone-950/70 via-transparent to-transparent"
+    ></div>
   </div>
 
   <!-- Subtle architectural grid overlay -->
-  <div class="absolute inset-0 z-[1] opacity-[0.025] bg-[linear-gradient(rgba(255,255,255,1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,1)_1px,transparent_1px)] bg-[size:80px_80px] pointer-events-none"></div>
+  <div
+    class="absolute inset-0 z-[1] opacity-[0.025] bg-[linear-gradient(rgba(255,255,255,1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,1)_1px,transparent_1px)] bg-[size:80px_80px] pointer-events-none"
+  ></div>
 
   <!-- Amber glow accent — decorative top-left -->
-  <div class="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full bg-amber-600/10 blur-[120px] pointer-events-none z-[1]"></div>
+  <div
+    class="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full bg-amber-600/10 blur-[120px] pointer-events-none z-[1]"
+  ></div>
 
   <!-- ── Main Content ── -->
-  <div class="container mx-auto px-6 md:px-12 relative z-10 py-20 lg:py-0 w-full">
+  <div
+    class="container mx-auto px-6 md:px-12 relative z-10 py-20 lg:py-0 w-full"
+  >
     <div class="max-w-2xl xl:max-w-3xl">
-
       <!-- Eyebrow / brand line -->
       <div class="flex items-center gap-4 mb-8">
         <div class="w-12 h-px bg-amber-500"></div>
-        <span class="text-amber-500 uppercase tracking-[0.35em] text-[11px] font-bold">
+        <span
+          class="text-amber-500 uppercase tracking-[0.35em] text-[11px] font-bold"
+        >
           Architecture &amp; Interior Design
         </span>
       </div>
 
       <!-- Primary headline: light + bold contrast in two lines -->
       <h1 class="font-serif leading-[1.08] tracking-tight text-white mb-6">
-        <span class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-extralight opacity-90">
+        <span
+          class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-extralight opacity-90"
+        >
           Where Vision
         </span>
-        <span class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-bold text-amber-400">
+        <span
+          class="block text-5xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-bold text-amber-400"
+        >
           Meets Craft.
         </span>
       </h1>
 
       <!-- Typewriter animated tagline -->
       <div class="flex items-center gap-2 mb-8 min-h-[2rem]">
-        <p class="text-base md:text-lg text-stone-400 font-light italic tracking-wide">
-          <span class="border-r-2 border-amber-500 pr-1.5 animate-pulse">{{ heroTitle() }}</span>
+        <p
+          class="text-base md:text-lg text-stone-400 font-light italic tracking-wide"
+        >
+          <span class="border-r-2 border-amber-500 pr-1.5 animate-pulse">{{
+            heroTitle()
+          }}</span>
         </p>
       </div>
 
       <!-- Sub-copy -->
-      <p class="text-stone-400 text-sm md:text-base max-w-lg leading-relaxed mb-10 font-light">
-        Over <strong class="text-white font-semibold">35 years</strong> of excellence
-        transforming ideas into breathtaking spaces — from intimate residences to
-        iconic public landmarks.
+      <p
+        class="text-stone-400 text-sm md:text-base max-w-lg leading-relaxed mb-10 font-light"
+      >
+        Over <strong class="text-white font-semibold">35 years</strong> of
+        excellence transforming ideas into breathtaking spaces — from intimate
+        residences to iconic public landmarks.
       </p>
 
       <!-- Dual CTA row -->
@@ -141,9 +163,16 @@
           Explore Our Work
           <svg
             class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300"
-            fill="none" stroke="currentColor" viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
           >
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M14 5l7 7m0 0l-7 7m7-7H3"
+            />
           </svg>
         </a>
         <!-- Secondary ghost CTA -->
@@ -156,29 +185,48 @@
       </div>
 
       <!-- Stats row — years · projects · clients -->
-      <div class="flex flex-wrap items-center gap-8 md:gap-12 border-t border-stone-800 pt-8">
+      <div
+        class="flex flex-wrap items-center gap-8 md:gap-12 border-t border-stone-800 pt-8"
+      >
         <div>
-          <span class="block text-3xl md:text-4xl font-bold font-serif text-white">
-            <span class="tabular-nums" [appCountUp]="35">35</span><span class="text-amber-500">+</span>
+          <span
+            class="block text-3xl md:text-4xl font-bold font-serif text-white"
+          >
+            <span class="tabular-nums" [appCountUp]="35">35</span
+            ><span class="text-amber-500">+</span>
           </span>
-          <span class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block">Years of Excellence</span>
+          <span
+            class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block"
+            >Years of Excellence</span
+          >
         </div>
         <div class="w-px h-10 bg-stone-800 hidden sm:block"></div>
         <div>
-          <span class="block text-3xl md:text-4xl font-bold font-serif text-white">
-            <span class="tabular-nums" [appCountUp]="500">500</span><span class="text-amber-500">+</span>
+          <span
+            class="block text-3xl md:text-4xl font-bold font-serif text-white"
+          >
+            <span class="tabular-nums" [appCountUp]="500">500</span
+            ><span class="text-amber-500">+</span>
           </span>
-          <span class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block">Projects Delivered</span>
+          <span
+            class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block"
+            >Projects Delivered</span
+          >
         </div>
         <div class="w-px h-10 bg-stone-800 hidden sm:block"></div>
         <div>
-          <span class="block text-3xl md:text-4xl font-bold font-serif text-white">
-            <span class="tabular-nums" [appCountUp]="50">50</span><span class="text-amber-500">+</span>
+          <span
+            class="block text-3xl md:text-4xl font-bold font-serif text-white"
+          >
+            <span class="tabular-nums" [appCountUp]="50">50</span
+            ><span class="text-amber-500">+</span>
           </span>
-          <span class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block">Happy Clients</span>
+          <span
+            class="text-[10px] uppercase tracking-widest text-stone-500 mt-1 block"
+            >Happy Clients</span
+          >
         </div>
       </div>
-
     </div>
   </div>
 
@@ -189,17 +237,26 @@
       class="animate-bounce flex flex-col items-center gap-2 text-stone-500 hover:text-amber-500 transition-colors duration-300 cursor-pointer focus:outline-none"
     >
       <span class="text-[9px] uppercase tracking-[0.35em]">Scroll</span>
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"/>
+      <svg
+        class="w-4 h-4"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+          d="M19 9l-7 7-7-7"
+        />
       </svg>
     </button>
   </div>
-
 </section>
 
 <!-- Services Overview -->
 <section
-  class="py-24 bg-stone-50 dark:bg-stone-800 transition-colors duration-300 relative overflow-hidden"
+  class="py-24 bg-cream dark:bg-stone-800 transition-colors duration-300 relative overflow-hidden"
 >
   <!-- Decorative Background Elements -->
   <div
@@ -402,7 +459,7 @@
 
 <!-- Masterpieces -->
 <section
-  class="py-24 bg-stone-50 dark:bg-stone-900 transition-colors duration-300 relative overflow-hidden"
+  class="py-24 bg-cream dark:bg-stone-900 transition-colors duration-300 relative overflow-hidden"
 >
   <div class="container mx-auto px-6 relative z-10">
     <div class="flex flex-col items-center mb-16 text-center">
@@ -547,140 +604,142 @@
 
 <!-- NEW DESIGN: Editorial Testimonials (temporarily hidden — toggle `showTestimonials` in home.component.ts) -->
 @if (showTestimonials) {
-<section
-  class="py-32 bg-stone-900 border-y border-stone-800 text-stone-100 dark:bg-stone-950 transition-colors duration-300 relative overflow-hidden"
->
-  <!-- Decorative huge quote mark -->
-  <div
-    class="absolute top-0 left-0 md:top-20 md:left-20 text-[15rem] md:text-[30rem] font-serif leading-none text-stone-800 opacity-30 select-none pointer-events-none font-bold"
+  <section
+    class="py-32 bg-stone-900 border-y border-stone-800 text-stone-100 dark:bg-stone-950 transition-colors duration-300 relative overflow-hidden"
   >
-    &ldquo;
-  </div>
-
-  <div class="container mx-auto px-6 relative z-10">
-    <div class="text-center mb-16">
-      <span
-        class="text-amber-500 font-semibold tracking-widest uppercase text-sm mb-4 block"
-        >Client Perspectives</span
-      >
-      <h2 class="text-4xl md:text-6xl font-light font-serif">Words of Trust</h2>
-      <div class="w-16 h-px bg-amber-500 mx-auto mt-8"></div>
+    <!-- Decorative huge quote mark -->
+    <div
+      class="absolute top-0 left-0 md:top-20 md:left-20 text-[15rem] md:text-[30rem] font-serif leading-none text-stone-800 opacity-30 select-none pointer-events-none font-bold"
+    >
+      &ldquo;
     </div>
 
-    <div class="max-w-4xl mx-auto relative h-[450px] md:h-[300px]">
-      @for (
-        testimonial of testimonials;
-        track testimonial.name;
-        let i = $index
-      ) {
-        <div
-          class="absolute inset-0 transition-all duration-1000 ease-in-out flex flex-col items-center justify-center text-center"
-          [style.opacity]="currentTestimonialIndex() === i ? '1' : '0'"
-          [style.pointer-events]="
-            currentTestimonialIndex() === i ? 'auto' : 'none'
-          "
-          [style.transform]="
-            currentTestimonialIndex() === i
-              ? 'translateY(0)'
-              : 'translateY(20px)'
-          "
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="text-center mb-16">
+        <span
+          class="text-amber-500 font-semibold tracking-widest uppercase text-sm mb-4 block"
+          >Client Perspectives</span
         >
-          <div class="mb-8">
-            <svg
-              class="w-8 h-8 text-amber-500 mx-auto"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"
-              />
-            </svg>
-          </div>
-          <p
-            class="text-2xl md:text-4xl font-light font-serif leading-relaxed mb-10 max-w-3xl"
+        <h2 class="text-4xl md:text-6xl font-light font-serif">
+          Words of Trust
+        </h2>
+        <div class="w-16 h-px bg-amber-500 mx-auto mt-8"></div>
+      </div>
+
+      <div class="max-w-4xl mx-auto relative h-[450px] md:h-[300px]">
+        @for (
+          testimonial of testimonials;
+          track testimonial.name;
+          let i = $index
+        ) {
+          <div
+            class="absolute inset-0 transition-all duration-1000 ease-in-out flex flex-col items-center justify-center text-center"
+            [style.opacity]="currentTestimonialIndex() === i ? '1' : '0'"
+            [style.pointer-events]="
+              currentTestimonialIndex() === i ? 'auto' : 'none'
+            "
+            [style.transform]="
+              currentTestimonialIndex() === i
+                ? 'translateY(0)'
+                : 'translateY(20px)'
+            "
           >
-            {{ testimonial.quote }}
-          </p>
-          <div class="flex flex-col md:flex-row items-center gap-4">
-            <app-image-with-loader
-              [src]="testimonial.avatar"
-              [alt]="testimonial.name"
-              imageClass="w-14 h-14 rounded-full object-cover shadow-xl border border-stone-700"
-            />
-            <div class="text-center md:text-left">
-              <p class="text-lg font-semibold tracking-wide text-white">
-                {{ testimonial.name }}
-              </p>
-              <p class="text-sm text-stone-400 uppercase tracking-wider">
-                {{ testimonial.title }}
-              </p>
+            <div class="mb-8">
+              <svg
+                class="w-8 h-8 text-amber-500 mx-auto"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"
+                />
+              </svg>
+            </div>
+            <p
+              class="text-2xl md:text-4xl font-light font-serif leading-relaxed mb-10 max-w-3xl"
+            >
+              {{ testimonial.quote }}
+            </p>
+            <div class="flex flex-col md:flex-row items-center gap-4">
+              <app-image-with-loader
+                [src]="testimonial.avatar"
+                [alt]="testimonial.name"
+                imageClass="w-14 h-14 rounded-full object-cover shadow-xl border border-stone-700"
+              />
+              <div class="text-center md:text-left">
+                <p class="text-lg font-semibold tracking-wide text-white">
+                  {{ testimonial.name }}
+                </p>
+                <p class="text-sm text-stone-400 uppercase tracking-wider">
+                  {{ testimonial.title }}
+                </p>
+              </div>
             </div>
           </div>
-        </div>
-      }
-    </div>
-
-    <!-- Navigation -->
-    <div class="flex items-center justify-center gap-8 mt-12">
-      <button
-        (click)="prevTestimonial()"
-        class="w-12 h-12 rounded-full border border-stone-700 hover:border-amber-500 hover:bg-amber-500 hover:text-stone-900 flex items-center justify-center transition-all duration-300"
-      >
-        <svg
-          class="w-5 h-5"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.5"
-            d="M15 19l-7-7 7-7"
-          ></path>
-        </svg>
-      </button>
-
-      <div class="flex items-center gap-3">
-        @for (testimonial of testimonials; track $index; let i = $index) {
-          <button
-            (click)="selectTestimonial(i)"
-            class="h-px transition-all duration-300"
-            [class.bg-amber-500]="currentTestimonialIndex() === i"
-            [class.bg-stone-700]="currentTestimonialIndex() !== i"
-            [class.w-8]="currentTestimonialIndex() === i"
-            [class.w-4]="currentTestimonialIndex() !== i"
-          ></button>
         }
       </div>
 
-      <button
-        (click)="nextTestimonial()"
-        class="w-12 h-12 rounded-full border border-stone-700 hover:border-amber-500 hover:bg-amber-500 hover:text-stone-900 flex items-center justify-center transition-all duration-300"
-      >
-        <svg
-          class="w-5 h-5"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
+      <!-- Navigation -->
+      <div class="flex items-center justify-center gap-8 mt-12">
+        <button
+          (click)="prevTestimonial()"
+          class="w-12 h-12 rounded-full border border-stone-700 hover:border-amber-500 hover:bg-amber-500 hover:text-stone-900 flex items-center justify-center transition-all duration-300"
         >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="1.5"
-            d="M9 5l7 7-7 7"
-          ></path>
-        </svg>
-      </button>
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M15 19l-7-7 7-7"
+            ></path>
+          </svg>
+        </button>
+
+        <div class="flex items-center gap-3">
+          @for (testimonial of testimonials; track $index; let i = $index) {
+            <button
+              (click)="selectTestimonial(i)"
+              class="h-px transition-all duration-300"
+              [class.bg-amber-500]="currentTestimonialIndex() === i"
+              [class.bg-stone-700]="currentTestimonialIndex() !== i"
+              [class.w-8]="currentTestimonialIndex() === i"
+              [class.w-4]="currentTestimonialIndex() !== i"
+            ></button>
+          }
+        </div>
+
+        <button
+          (click)="nextTestimonial()"
+          class="w-12 h-12 rounded-full border border-stone-700 hover:border-amber-500 hover:bg-amber-500 hover:text-stone-900 flex items-center justify-center transition-all duration-300"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="1.5"
+              d="M9 5l7 7-7 7"
+            ></path>
+          </svg>
+        </button>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 }
 
 <!-- === PREVIOUS TRUSTED BY SECTION COMMENTED OUT === -->
 <!--
 @if (false) {
-<section class="py-20 bg-stone-50 dark:bg-stone-900 overflow-hidden transition-colors duration-300">
+<section class="py-20 bg-cream dark:bg-stone-900 overflow-hidden transition-colors duration-300">
   <div class="container mx-auto px-6">
     <h2 class="text-center text-2xl font-semibold text-stone-600 dark:text-stone-300 mb-8">
       Trusted by the best in the industry
@@ -714,7 +773,7 @@
 
 <!-- NEW DESIGN: Interactive & Responsive Trusted By -->
 <section
-  class="py-24 bg-stone-50 dark:bg-stone-950 border-t border-stone-200 dark:border-stone-900 overflow-hidden relative transition-colors duration-300"
+  class="py-24 bg-cream dark:bg-stone-950 border-t border-stone-200 dark:border-stone-900 overflow-hidden relative transition-colors duration-300"
 >
   <div class="container mx-auto px-4 md:px-6 mb-16 text-center">
     <span
@@ -863,10 +922,10 @@
 
     <!-- Stronger Edges to hide entering/leaving cards smoothly -->
     <div
-      class="absolute inset-y-0 left-0 w-16 md:w-48 bg-gradient-to-r from-stone-50 via-stone-50/90 to-transparent dark:from-stone-950 dark:via-stone-950/90 dark:to-transparent pointer-events-none z-10 transition-colors duration-300"
+      class="absolute inset-y-0 left-0 w-16 md:w-48 bg-gradient-to-r from-cream via-cream/90 to-transparent dark:from-stone-950 dark:via-stone-950/90 dark:to-transparent pointer-events-none z-10 transition-colors duration-300"
     ></div>
     <div
-      class="absolute inset-y-0 right-0 w-16 md:w-48 bg-gradient-to-l from-stone-50 via-stone-50/90 to-transparent dark:from-stone-950 dark:via-stone-950/90 dark:to-transparent pointer-events-none z-10 transition-colors duration-300"
+      class="absolute inset-y-0 right-0 w-16 md:w-48 bg-gradient-to-l from-cream via-cream/90 to-transparent dark:from-stone-950 dark:via-stone-950/90 dark:to-transparent pointer-events-none z-10 transition-colors duration-300"
     ></div>
   </div>
 </section>

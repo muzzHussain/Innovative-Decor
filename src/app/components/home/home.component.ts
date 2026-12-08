@@ -12,12 +12,12 @@ import { CountUpDirective } from '../../directives/count-up.directive';
 })
 export class HomeComponent implements OnInit, OnDestroy {
   projects = [
-    { src: 'assets/images/Modern_living_room.jpg', alt: 'Modern Living Room', category: 'Interior Decor' },
-    { src: 'assets/images/Corporate_Office_Space.jpg', alt: 'Corporate Office Space', category: 'Commercial' },
-    { src: 'assets/images/Luxury_Apartment_Interior.jpg', alt: 'Luxury Apartment Interior', category: 'Residential' },
+    { src: 'assets/images/work_images/residential/Modern_living_room.jpg', alt: 'Modern Living Room', category: 'Interior Decor' },
+    { src: 'assets/images/work_images/commercial/Corporate_Office_Space.jpg', alt: 'Corporate Office Space', category: 'Commercial' },
+    { src: 'assets/images/work_images/residential/Luxury_Apartment_Interior.jpg', alt: 'Luxury Apartment Interior', category: 'Residential' },
     { src: 'assets/images/Government_Building_Hall.jpg', alt: 'Government Building Hall', category: 'Public Sector' },
-    { src: 'assets/images/Cozy_Dream_Home_Bedroom.jpg', alt: 'Cozy Dream Home Bedroom', category: 'Interior Decor' },
-    { src: 'assets/images/Sleek_kitchen_design.jpg', alt: 'Sleek Kitchen Design', category: 'Residential' },
+    { src: 'assets/images/work_images/residential/Cozy_Dream_Home_Bedroom.jpg', alt: 'Cozy Dream Home Bedroom', category: 'Interior Decor' },
+    { src: 'assets/images/work_images/residential/Sleek_kitchen_design.jpg', alt: 'Sleek Kitchen Design', category: 'Residential' },
   ];
   // projects = [
   //   { src: 'https://picsum.photos/seed/project1/800/600', alt: 'Modern Living Room' },
@@ -37,6 +37,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     { name: 'DCA Architect', logo: 'DC' },
     { name: 'Apperal Training & Desing Centre', logo: 'AT' },
     { name: 'Hero Cycle', logo: 'HC' },
+    { name: 'Indian Oil', logo: 'IO' },
   ];
 
    testimonials = [

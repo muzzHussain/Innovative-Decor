@@ -11,7 +11,11 @@
     <div class="w-20 h-1 bg-gradient-to-r from-amber-400 to-amber-600 rounded-full mx-auto mb-6"></div>
     <p class="text-lg text-stone-400 max-w-3xl mx-auto leading-relaxed">
       Every masterpiece begins with precision planning. Explore how we transform architectural
-      concepts through floor plans, elevation views, technical drawings, and photorealistic 3D visualizations.
+      @if (show3dDesigns) {
+        concepts through floor plans, elevation views, technical drawings, and photorealistic 3D visualizations.
+      } @else {
+        concepts through floor plans, elevation views, and detailed technical drawings.
+      }
     </p>
   </div>
 
