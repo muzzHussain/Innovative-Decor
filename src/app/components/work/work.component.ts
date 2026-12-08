@@ -29,8 +29,8 @@ export class WorkComponent implements OnDestroy {
     { id: 1, category: 'Commercial', title: 'Metropolis Corporate Tower', imageUrl: 'assets/images/Metropolis_Corporate_Tower.jpg', width: 640, height: 630 },
     { id: 8, category: 'Commercial', title: 'Hero Cycle Showroom', imageUrl: 'assets/images/work_images/commercial/Hero_cycle_showroom.jpg', width: 404, height: 316 },
     { id: 13, category: 'Commercial', title: 'Corporate Office Space', imageUrl: 'assets/images/work_images/commercial/Corporate_Office_Space.jpg', width: 474, height: 829 },
-    { id: 23, category: 'Commercial', title: 'Corporate Office Tower', imageUrl: 'assets/images/work_images/commercial/Gemini_Generated_Image_xw1f6txw1f6txw1f.png', width: 1344, height: 756 },
-    { id: 19, category: 'Commercial', title: 'Executive Lounge', imageUrl: 'assets/images/work_images/commercial/Gemini_Generated_Image_kt2h3bkt2h3bkt2h.png', width: 1344, height: 756 },
+    { id: 23, category: 'Commercial', title: 'Corporate Office Tower', imageUrl: 'assets/images/work_images/commercial/commercial-2.png', width: 1344, height: 756 },
+    { id: 19, category: 'Commercial', title: 'Executive Lounge', imageUrl: 'assets/images/work_images/commercial/commercial-1.png', width: 1344, height: 756 },
     // Residential
     { id: 2, category: 'Residential', title: 'Apartments', imageUrl: 'assets/images/work_images/residential/Apartments.jpg', width: 736, height: 736 },
     { id: 4, category: 'Residential', title: 'Villa Wardrobe', imageUrl: 'assets/images/villa_wardobe.jpg', width: 474, height: 842 },
@@ -39,17 +39,17 @@ export class WorkComponent implements OnDestroy {
     { id: 15, category: 'Residential', title: 'Luxury Apartment Interior', imageUrl: 'assets/images/work_images/residential/Luxury_Apartment_Interior.jpg', width: 735, height: 946 },
     { id: 16, category: 'Residential', title: 'Cozy Dream Home Bedroom', imageUrl: 'assets/images/work_images/residential/Cozy_Dream_Home_Bedroom.jpg', width: 736, height: 1107 },
     { id: 17, category: 'Residential', title: 'Sleek Kitchen Design', imageUrl: 'assets/images/work_images/residential/Sleek_kitchen_design.jpg', width: 736, height: 1104 },
-    { id: 18, category: 'Residential', title: 'Master Bedroom Suite', imageUrl: 'assets/images/work_images/residential/Gemini_Generated_Image_xavtd4xavtd4xavt.png', width: 1376, height: 768 },
+    { id: 18, category: 'Residential', title: 'Master Bedroom Suite', imageUrl: 'assets/images/work_images/residential/residential-1.png', width: 1376, height: 768 },
     // Government
     { id: 3, category: 'Government', title: 'City Central Library', imageUrl: 'assets/images/City_Central_Library.jpg', width: 736, height: 552 },
     { id: 7, category: 'Government', title: 'AEPC', imageUrl: 'assets/images/work_images/government/AEPC.jpg', width: 735, height: 490 },
-    { id: 20, category: 'Government', title: 'Government Office Reception', imageUrl: 'assets/images/work_images/government/Gemini_Generated_Image_bzu136bzu136bzu1.png', width: 1344, height: 756 },
-    { id: 21, category: 'Government', title: 'Public Service Centre', imageUrl: 'assets/images/work_images/government/Gemini_Generated_Image_g5pt2xg5pt2xg5pt.png', width: 1344, height: 756 },
-    { id: 22, category: 'Government', title: 'Conference Boardroom', imageUrl: 'assets/images/work_images/government/Gemini_Generated_Image_wmtruswmtruswmtr.png', width: 1344, height: 756 },
+    { id: 20, category: 'Government', title: 'Government Office Reception', imageUrl: 'assets/images/work_images/government/government-1.png', width: 1344, height: 756 },
+    { id: 21, category: 'Government', title: 'Public Service Centre', imageUrl: 'assets/images/work_images/government/government-2.png', width: 1344, height: 756 },
+    { id: 22, category: 'Government', title: 'Conference Boardroom', imageUrl: 'assets/images/work_images/government/government-4.png', width: 1344, height: 756 },
     // Retail
-    { id: 9, category: 'Retail', title: 'Courtyard Fashion Boutique', imageUrl: 'assets/images/work_images/retail/Gemini_Generated_Image_1s3981s3981s3981.png', width: 1200, height: 896 },
-    { id: 10, category: 'Retail', title: 'Jewellery Showroom', imageUrl: 'assets/images/work_images/retail/Gemini_Generated_Image_2thwr82thwr82thw.png', width: 1200, height: 896 },
-    { id: 11, category: 'Retail', title: 'Curved-Ceiling Fashion Store', imageUrl: 'assets/images/work_images/retail/Gemini_Generated_Image_8j6yv98j6yv98j6y.png', width: 1200, height: 896 },
+    { id: 9, category: 'Retail', title: 'Courtyard Fashion Boutique', imageUrl: 'assets/images/work_images/retail/retail-1.png', width: 1200, height: 896 },
+    { id: 10, category: 'Retail', title: 'Jewellery Showroom', imageUrl: 'assets/images/work_images/retail/retail-2.png', width: 1200, height: 896 },
+    { id: 11, category: 'Retail', title: 'Curved-Ceiling Fashion Store', imageUrl: 'assets/images/work_images/retail/retail-3.png', width: 1200, height: 896 },
   ];
 
   categories = ['All', ...new Set(this.allProjects.map(p => p.category))];
